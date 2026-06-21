@@ -144,9 +144,7 @@ More on [medium.com/@ravishtiwari](https://medium.com/@ravishtiwari)
 - LinkedIn: [linkedin.com/in/ravishtiwari](https://www.linkedin.com/in/ravishtiwari)
 <!-- Site: [your-domain.com](https://your-domain.com) -->
 
-  OPTIONAL GitHub stats — uncomment and replace ravishtiwari once your handle is confirmed.
-
-  <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?ravishtiwari=ravishtiwari&show_icons=true&hide_border=true&theme=tokyonight" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?ravishtiwari=ravishtiwari&layout=compact&hide_border=true&theme=tokyonight" height="160" />
-  </div>
+  <!-- <div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ravishtiwari&show_icons=true&hide_border=true&theme=tokyonight" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ravishtiwari&layout=compact&hide_border=true&theme=tokyonight" height="160" />
+  </div> -->
