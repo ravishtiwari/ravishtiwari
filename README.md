@@ -50,6 +50,7 @@ CERTS     AWS CSA, AWS CDA, CKA, Azure AZ-301, Zend ZCE
 - **Gemma3 LoRA on Vertex AI** — fine-tuned model inference; fine-tuned Llama2-based models on custom datasets with ML teams.
 - **Multi-cloud ML training** — PyTorch / TensorFlow on SageMaker, EC2 Deep-Learning VMs, GCP Compute and TPU v3; automated provisioning and **training cost tracking for ROI**.
 - **MLOps lifecycle** — training-to-inference pipelines across AWS and GCP, with experiment tracking (Weights & Biases) on Kubernetes.
+- **Cloud Management Platform** — multi-tenant SaaS on AWS for FinOps visibility; event-driven architecture (Lambda, SQS, DynamoDB) with Terraform IaC, tracking cost and usage across teams.
 - **Serverless ML APIs** — served pickle models as Lambda REST APIs with on-demand loading, and made Python apps AWS IAM role-aware.
 
 ## 🔁  DevOps & DevSecOps
@@ -83,6 +84,14 @@ CERTS     AWS CSA, AWS CDA, CKA, Azure AZ-301, Zend ZCE
 
 <img src="badges/badge_vertex_ai.svg" height="40" alt="Vertex AI" /> <img src="badges/badge_sagemaker.svg" height="40" alt="SageMaker" /> <img src="badges/badge_pytorch.svg" height="40" alt="PyTorch" /> <img src="badges/badge_tensorflow.svg" height="40" alt="TensorFlow" /> <img src="badges/badge_vllm.svg" height="40" alt="vLLM" /> <img src="badges/badge_wandb.svg" height="40" alt="Weights and Biases" />
 
+**Inferencing Platforms**
+
+`RayServe` · `KubeRay` · `KServe` · `TGI` · `vLLM` · `SGLang`
+
+**MLOps & Observability**
+
+`LangFuse` · `Evidently` · `Weights & Biases` · `NVIDIA NeMo`
+
 **Containers & Orchestration**
 
 <img src="badges/badge_kubernetes.svg" height="40" alt="Kubernetes" /> <img src="badges/badge_docker.svg" height="40" alt="Docker" />
@@ -106,6 +115,8 @@ CERTS     AWS CSA, AWS CDA, CKA, Azure AZ-301, Zend ZCE
 **Monitoring & Security**
 
 <img src="badges/badge_prometheus.svg" height="40" alt="Prometheus" /> <img src="badges/badge_grafana.svg" height="40" alt="Grafana" /> <img src="badges/badge_sonarqube.svg" height="40" alt="SonarQube" />
+
+`Trivy` · `PaloAlto Prisma`
 
 ---
 
